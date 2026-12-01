@@ -69,4 +69,4 @@ The proceedings of PLACES 2027 with accepted research papers will be published
 as a volume of [EPTCS](https://eptcs.org/).
 
 ## Special Issue
-The very best papers will be invited in a special issue.
+The very best papers will be invited in a special issue (most likely at JLAMP).
