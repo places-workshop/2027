@@ -15,7 +15,13 @@ permalink: /committees
 
 ## Programme Committee
 
-TBA
+- [Francesco Dagnino](https://dibris.unige.it/francesco.dagnino%40unige.it), University of Genova, IT
+- [Ping Hou](https://www.cs.ox.ac.uk/people/ping.hou/), University of Oxford, UK
+- [Ivan Lanese](http://www.cs.unibo.it/~lanese/), University of Bologna, IT 
+- [Alceste Scalas](https://people.compute.dtu.dk/~alcsc/), Technical University of Denmark, DK 
+- [Emilio Tuosto](https://cs.gssi.it/emilio.tuosto/), Gran Sasso Science Institute, IT
+- [Laura Voinea](https://lauravoinea.github.io/), University of Kent, UK
+
 
 ## Organising Committee
 
