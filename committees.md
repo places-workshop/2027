@@ -9,7 +9,7 @@ permalink: /committees
 
 ## Programme co-Chairs
 
-- [Franco Barbanera](http://www.dmi.unict.it/barba/), University of Catania, Italy
+- [Franco Barbanera](http://www.dmi.unict.it/barba/), University of Catania, IT
 - [Kirstin Peters](https://www.uni-augsburg.de/en/fakultaet/fai/informatik/prof/swtti/team/kirstin-peters/), Universität Augsburg, DE
 
 
