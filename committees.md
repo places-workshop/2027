@@ -9,13 +9,13 @@ permalink: /committees
 
 ## Programme co-Chairs
 
-- [Franco Barbanera](http://www.dmi.unict.it/barba/), University of Catania, IT
+- [Franco Barbanera](https://carbonem.github.io/), University of Catania, IT
 - [Kirstin Peters](https://www.uni-augsburg.de/en/fakultaet/fai/informatik/prof/swtti/team/kirstin-peters/), Universität Augsburg, DE
 
 
 ## Programme Committee
 
-
+- [Marco Carbone](https://dibris.unige.it/francesco.dagnino%40unige.it),  IT University of Copenhagen, DK
 - [Francesco Dagnino](https://dibris.unige.it/francesco.dagnino%40unige.it), University of Genova, IT
 - [Ornela Dardha](https://www.dcs.gla.ac.uk/~ornela/), University of Glasgow, UK
 - [Ping Hou](https://www.cs.ox.ac.uk/people/ping.hou/), University of Oxford, UK
