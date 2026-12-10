@@ -10,7 +10,7 @@ nav_exclude: true
 # PLACES 2027: 18th Workshop on Programming Language Approaches to Concurrency and Communication-cEntric Software
 
 
-**11 April 2027, Aalborg, Denmark**
+**11 April 2027, Copenhagen, Denmark**
 {:style="font-size:1.75em;"}
 
 _Workshop affiliated with [ETAPS 2027](https://etaps.org/2027/)_
