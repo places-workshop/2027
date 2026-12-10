@@ -21,7 +21,7 @@ permalink: /committees
 - [Ping Hou](https://www.cs.ox.ac.uk/people/ping.hou/), University of Oxford, UK
 - [Ivan Lanese](http://www.cs.unibo.it/~lanese/), University of Bologna, IT 
 - [Elaine Li](https://efl9013.github.io/), Columbia University, USA
-- [Simona Prokic](), University of Novi Sad, RS
+- [Simona Prokic](https://imft.ftn.uns.ac.rs/simona/), University of Novi Sad, RS
 - [Alceste Scalas](https://people.compute.dtu.dk/~alcsc/), Technical University of Denmark, DK 
 - [Emilio Tuosto](https://cs.gssi.it/emilio.tuosto/), Gran Sasso Science Institute, IT
 - [Laura Voinea](https://lauravoinea.github.io/), University of Kent, UK
