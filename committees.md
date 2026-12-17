@@ -16,6 +16,7 @@ permalink: /committees
 ## Programme Committee
 
 - [Marco Carbone](https://carbonem.github.io/),  IT University of Copenhagen, DK
+- [Valentina Castiglioni](https://research.tue.nl/p/en/persons/valentina-castiglioni),  Eindhoven University of Technology, NL
 - [Francesco Dagnino](https://dibris.unige.it/francesco.dagnino%40unige.it), University of Genova, IT
 - [Ornela Dardha](https://www.dcs.gla.ac.uk/~ornela/), University of Glasgow, UK
 - [Ping Hou](https://www.cs.ox.ac.uk/people/ping.hou/), University of Oxford, UK
